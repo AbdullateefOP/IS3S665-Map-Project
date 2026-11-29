@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Leaflet Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="css/styles.css"> 
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+
+    <div class="navbar">
+        <h2>IS3S665 Coursework 2</h2>
+        <div class="nav-links">
+            <a href="is3s665cw2.html">Home</a>
+            <a href="leaflet.html" class="active">Leaflet Map</a>
+            <a href="openlayers.html">OpenLayers Map</a>
+        </div>
+    </div>
+
+    <!-- This holds the map on the left and the panel on the right -->
+    <div class="map-wrapper">
+        
+        <!-- The map itself -->
+        <div id="map"></div>
+
+        <!-- The side panel with controls -->
+        <div class="side-panel">
+            
+            <div class="panel-box">
+                <h3>Map Layers</h3>
+                <label><input type="checkbox" checked> Show Base Map</label><br>
+                <label><input type="checkbox" checked> Show Flood WMS</label><br>
+                <label><input type="checkbox" checked> Show Transport Hubs</label>
+            </div>
+
+            <div class="panel-box">
+                <h3>Filter Data</h3>
+                <select>
+                    <option>Show Everything</option>
+                    <option>Only Transport</option>
+                    <option>Only Tourist Sites</option>
+                </select>
+                <button onclick="alert('Filter feature coming soon!')">Apply Filter</button>
+            </div>
+
+            <div class="panel-box">
+                <h3>Feature Inspector</h3>
+                <p id="info-box">Click a point on the map to see its details here.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Link to our javascript file -->
+    <script src="js/leaflet-map.js"></script>
+</body>
+</html>

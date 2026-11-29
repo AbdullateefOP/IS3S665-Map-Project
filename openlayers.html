@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>OpenLayers Map</title>
+    <!-- OpenLayers CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@v7.3.0/ol.css" type="text/css">
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="css/styles.css"> 
+    <!-- OpenLayers JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/ol@v7.3.0/dist/ol.js"></script>
+</head>
+<body>
+
+    <div class="navbar">
+        <h2>IS3S665 Coursework 2</h2>
+        <div class="nav-links">
+            <a href="is3s665cw2.html">Home</a>
+            <a href="leaflet.html">Leaflet Map</a>
+            <a href="openlayers.html" class="active">OpenLayers Map</a>
+        </div>
+    </div>
+
+    <!-- Map layout -->
+    <div class="map-wrapper">
+        <!-- The map container -->
+        <div id="map"></div>
+
+        <!-- The side panel -->
+        <div class="side-panel">
+            <div class="panel-box">
+                <h3>Map Layers</h3>
+                <p>base map: OpenStreetMap</p>
+                <p>Overlay: Environment Agency Flood WMS</p>
+                <p>Data: Transport Hubs</p>
+            </div>
+            
+            <div class="panel-box">
+                <h3>Feature Inspector</h3>
+                <p id="info-box">Click a point on the map to see its details here.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Link to your OpenLayers JS file -->
+    <script src="js/ol-map.js"></script>
+</body>
+</html>

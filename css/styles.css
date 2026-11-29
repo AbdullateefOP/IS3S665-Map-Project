@@ -1,0 +1,194 @@
+/* --- GLOBAL STYLES --- */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Modern font */
+    background-color: #f0f2f5; /* Softer background grey */
+    color: #333;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- NAVIGATION BAR --- */
+.navbar {
+    background-color: #1a1a1a; /* Slightly softer black */
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25px;
+    height: 65px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    flex-shrink: 0;
+    z-index: 1000; /* Keeps it above the map */
+}
+
+.navbar h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-links a {
+    color: #b0b0b0;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: white;
+    background-color: #333;
+}
+
+.nav-links a.active {
+    color: #1a1a1a;
+    background-color: #ffcc00; /* Yellow pill background for active page */
+    font-weight: bold;
+}
+
+/* --- HOME PAGE CONTENT --- */
+.home-content {
+    padding: 40px;
+    text-align: center;
+    background-color: white;
+    margin: 60px auto;
+    max-width: 650px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Deeper, softer shadow */
+    border-top: 5px solid #ffcc00; /* Nice accent line */
+}
+
+.home-content h1 {
+    color: #1a1a1a;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    color: #555;
+    line-height: 1.8;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.home-content strong {
+    color: #222;
+    font-size: 18px;
+}
+
+/* --- MAP LAYOUT (Leaflet & OpenLayers) --- */
+.map-wrapper {
+    display: flex;
+    flex: 1;
+    height: calc(100vh - 65px); /* Matches navbar height */
+}
+
+#map {
+    flex: 1;
+    height: 100%;
+}
+
+/* --- SIDE PANEL (Dashboard Style) --- */
+.side-panel {
+    width: 340px;
+    background-color: #ffffff;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-left: 1px solid #e0e0e0;
+    box-shadow: -5px 0 15px rgba(0, 0, 0, 0.03); /* Soft shadow casting onto the map */
+}
+
+.panel-box {
+    background-color: #f8f9fa; /* Very light grey box */
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.panel-box h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #2c3e50;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 10px;
+    font-weight: 600;
+}
+
+/* Styling the checkboxes/labels inside the panel */
+.panel-box label {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #475569;
+    cursor: pointer;
+}
+
+.panel-box input[type="checkbox"] {
+    margin-right: 10px;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+/* Styling Dropdowns (Select) */
+.panel-box select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: white;
+    outline: none;
+    cursor: pointer;
+}
+
+/* Styling Buttons */
+.panel-box button {
+    width: 100%;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+    background-color: #3b82f6; /* Modern blue button */
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.panel-box button:hover {
+    background-color: #2563eb; /* Darker blue on hover */
+}
+
+/* Feature Inspector specific styling */
+#feature-info {
+    font-size: 14px;
+    color: #64748b;
+    line-height: 1.5;
+}
